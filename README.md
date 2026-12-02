@@ -5,22 +5,17 @@ W6 Practice: Camera & Lighting, Game Development, CADT.
 One Unity project with **7 theme scenes**. Each scene has a level, theme props, a playable player and a small goal.
 Every scene ships with **only 1 Main Camera and 1 Directional Light**. Students add every other camera and light.
 
-Everything is built from Unity primitives and plain-color materials made by script. No third-party or copyrighted assets.
+Everything is built from Unity primitives and plain-color materials. No third-party or copyrighted assets.
 
 ---
 
-## For the lecturer: build the project (once)
+## For the lecturer: set up the project (once)
 
-1. Unity Hub › New project › **Universal 3D (URP)** template. Unity **[version]** (2022.3 LTS or Unity 6).
-2. Copy the `Assets` folder from this package into the new project (merge with the existing `Assets`).
-3. Menu: **Tools › Starter Projects › Build All 7 Themes**. Wait for the "All 7 theme scenes are built" message.
-4. Open each scene in `Assets/Scenes` and press Play to check it.
-5. Optional: delete the template's `SampleScene` and `TutorialInfo` folder.
-6. Commit `Assets`, `Packages`, `ProjectSettings`, `README.md`, `.gitignore`. Do **not** commit `Library`.
+1. Open the project in Unity **6000.3.8f1** (Unity 6.3 LTS). First import takes 5-10 minutes.
+2. Open each scene in `Assets/Scenes` and press Play to check it.
+3. Commit `Assets`, `Packages`, `ProjectSettings`, `README.md`, `.gitignore`. Do **not** commit `Library`.
 
-You can rebuild any single theme from **Tools › Starter Projects › 0X Theme**.
-Rebuilding **overwrites** that scene, so do it before students fork the project.
-Layout, props and colors live in `Assets/Editor/StarterBuilder/Theme0X_*.cs`.
+The scenes are ready to use. Layout, props and colors are saved in the scenes, prefabs and materials, so edit them directly in Unity.
 
 ---
 
@@ -28,7 +23,7 @@ Layout, props and colors live in `Assets/Editor/StarterBuilder/Theme0X_*.cs`.
 
 1. Fork the repo (or GitHub › Code › Download ZIP). Open it in Unity **[version]**. First import takes 5–10 minutes.
 2. After the theme draw, open `Assets/Scenes/0X_YourTheme.unity` and press Play.
-3. Work only in **your theme scene** and the **`Assets/Themes/0X_YourTheme`** folder.
+3. Work only in **your theme scene** and the **`Assets/Materials/0X_YourTheme`** and **`Assets/Prefabs/0X_YourTheme`** folders.
 
 ### Controls
 
@@ -39,7 +34,7 @@ Layout, props and colors live in `Assets/Editor/StarterBuilder/Theme0X_*.cs`.
 | C | Switch camera (after you set up `CamSwitch`) |
 | P | Toggle Perspective / Orthographic (after you set up `CamSwitch`) |
 
-### Helper scripts (not attached): `Assets/Shared/Helpers`
+### Helper scripts (not attached): `Assets/Scripts/Helpers`
 
 | Script | Put it on | Does |
 |---|---|---|
@@ -83,7 +78,7 @@ Walls, floors and props are already marked **Static**, so baking works.
 
 ### Layers
 
-`Player`, `Environment`, `Minimap`, `Effects` are created by the builder.
+`Player`, `Environment`, `Minimap`, `Effects` already exist in the project.
 Level geometry is on **Environment**, the player on **Player**, the heist lasers on **Effects**.
 **Minimap** is empty: put your minimap icons there.
 
@@ -93,9 +88,11 @@ Level geometry is on **Environment**, the player on **Player**, the heist lasers
 
 ```
 Assets/
-  Editor/StarterBuilder/   scene builders (lecturer only)
-  Scenes/                  01_HauntedTemple … 07_FlatWorldPuzzle (created by the builder)
-  Shared/Scripts/          player, game manager, pickups, doors, hazards
-  Shared/Helpers/          CamSwitch, DayNight, LightFlicker (not attached)
-  Themes/0X_Name/Materials per-theme materials (created by the builder)
+  Scenes/                   01_HauntedTemple ... 07_FlatWorldPuzzle
+  Textures/                 put your textures here
+  Materials/0X_Name/        per-theme materials
+  Models/                   put your .fbx models here
+  Prefabs/0X_Name/          per-theme prop prefabs (Torch, Column, Brazier, ...)
+  Scripts/Gameplay/         player, game manager, pickups, doors, hazards
+  Scripts/Helpers/          CamSwitch, DayNight, LightFlicker (not attached)
 ```
