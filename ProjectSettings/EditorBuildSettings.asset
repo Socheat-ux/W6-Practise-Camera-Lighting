@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/01_HauntedTemple.unity
+    guid: 3fc05ea00d6ec544ea4289fa50368f7b
+  - enabled: 1
+    path: Assets/Scenes/02_SecurityCamHeist.unity
+    guid: 2a895ed6236fcbd49954977f422d1fc2
+  - enabled: 1
+    path: Assets/Scenes/03_SunriseToSunset.unity
+    guid: d4ec3831edf292547a625d4351aea7f4
+  - enabled: 1
+    path: Assets/Scenes/04_MinimapRacer.unity
+    guid: 4ce1556253e0bd84486627b69c71994c
+  - enabled: 1
+    path: Assets/Scenes/05_GlowCave.unity
+    guid: bef88cc9c688a644aa60c107b63128af
+  - enabled: 1
+    path: Assets/Scenes/06_BossArena.unity
+    guid: ffdffcb1c3cb7144bb11d82bfb1f3ac7
+  - enabled: 1
+    path: Assets/Scenes/07_FlatWorldPuzzle.unity
+    guid: 85ba75ac7881f124ea137fb25242b53a
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
