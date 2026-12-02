@@ -1,13 +1,26 @@
 using UnityEngine;
 
-// Collectible or checkpoint. Needs a trigger collider. Counts once, then hides.
+// Collectible or checkpoint. Counts once, then hides.
+// Adds an extra "reach" trigger at runtime so items on pedestals or plinths
+// can be collected just by walking up to them.
 public class Pickup : MonoBehaviour
 {
     public float spinSpeed = 60f;
     public bool bob = true;
     public float bobHeight = 0.15f;
+    [Tooltip("How close (in metres) the player must get to collect this.")]
+    public float reachRadius = 1.5f;
 
     Vector3 startPos;
+
+    void Awake()
+    {
+        var reach = gameObject.AddComponent<SphereCollider>();
+        reach.isTrigger = true;
+        Vector3 s = transform.lossyScale;
+        float maxScale = Mathf.Max(Mathf.Abs(s.x), Mathf.Abs(s.y), Mathf.Abs(s.z), 0.0001f);
+        reach.radius = reachRadius / maxScale;
+    }
 
     void Start()
     {

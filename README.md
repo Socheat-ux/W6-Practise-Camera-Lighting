@@ -11,7 +11,7 @@ Everything is built from Unity primitives and plain-color materials. No third-pa
 
 ## For the lecturer: set up the project (once)
 
-1. Open the project in Unity **6000.3.8f1** (Unity 6.3 LTS). First import takes 5-10 minutes.
+1. Open the project in Unity **6000.3.8f1** (Unity 6.3 LTS). The project is set up for **URP** (Linear color space, materials use URP/Lit). First import takes 5-10 minutes.
 2. Open each scene in `Assets/Scenes` and press Play to check it.
 3. Commit `Assets`, `Packages`, `ProjectSettings`, `README.md`, `.gitignore`. Do **not** commit `Library`.
 
@@ -21,7 +21,7 @@ The scenes are ready to use. Layout, props and colors are saved in the scenes, p
 
 ## For students
 
-1. Fork the repo (or GitHub › Code › Download ZIP). Open it in Unity **[version]**. First import takes 5–10 minutes.
+1. Fork the repo (or GitHub › Code › Download ZIP). Open it in Unity **6000.3.8f1** (Unity Hub › Add). The project uses **URP**. First import takes 5–10 minutes.
 2. After the theme draw, open `Assets/Scenes/0X_YourTheme.unity` and press Play.
 3. Work only in **your theme scene** and the **`Assets/Materials/0X_YourTheme`** and **`Assets/Prefabs/0X_YourTheme`** folders.
 
@@ -95,4 +95,5 @@ Assets/
   Prefabs/0X_Name/          per-theme prop prefabs (Torch, Column, Brazier, ...)
   Scripts/Gameplay/         player, game manager, pickups, doors, hazards
   Scripts/Helpers/          CamSwitch, DayNight, LightFlicker (not attached)
+  Settings/                 URP asset, renderer and default volume profile
 ```
