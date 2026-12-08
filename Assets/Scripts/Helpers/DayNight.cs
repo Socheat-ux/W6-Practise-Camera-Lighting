@@ -1,6 +1,5 @@
 using UnityEngine;
 
-// HELPER (not attached). Put on the Directional Light to rotate the sun or moon.
 public class DayNight : MonoBehaviour
 {
     public float degreesPerSecond = 10f;
@@ -19,10 +18,10 @@ public class DayNight : MonoBehaviour
 
     void Update()
     {
-        // Rotate the sun
+
         transform.Rotate(Vector3.right, degreesPerSecond * Time.deltaTime);
 
-        // Calculate color transition
+
         float cycle = Mathf.PingPong(Time.time / 20f, 1f);
 
         if (cycle < 0.5f)
