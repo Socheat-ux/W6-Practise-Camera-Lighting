@@ -121,11 +121,7 @@ Material:
     m_Colors:
     - _BaseColor: {r: 0.9019608, g: 0.8509804, b: 0.6509804, a: 1}
     - _Color: {r: 0.9019608, g: 0.8509804, b: 0.6509804, a: 1}
-<<<<<<< HEAD
     - _EmissionColor: {r: 3.7333336, g: 3.4666667, b: 2.039216, a: 1}
-=======
-    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
->>>>>>> 7-spot-light
     - _SpecColor: {r: 0.2, g: 0.2, b: 0.2, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
